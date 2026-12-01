@@ -1,6 +1,7 @@
 # loon-config
 
 Loon 规则配置，只包含 General / Proxy Group / Rule / Remote Rule，不含节点与订阅链接。
+节点在 Loon App 内自行添加，本配置不绑定任何机场。
 
 ## 订阅地址
 
@@ -17,5 +18,13 @@ https://testingcf.jsdelivr.net/gh/S2km1337/loon-config@main/ALL.loon.conf
 ## 使用
 
 1. Loon → 配置 → 添加配置 → 填入上面的 URL。
-2. 在 `[Remote Proxy]` 中添加自己的三个订阅，名称固定为：`订阅1`、`订阅2`、`订阅3`（AI 分组只用前两个）。
+2. 在 Loon 的「节点」页添加自己的订阅（本配置不内置订阅）。
 3. 首次加载远程规则需要联网，失败可在「规则」页手动更新。
+
+## 说明
+
+- `[Remote Filter]` 里的 `全部节点` 会排除套餐、到期、官网等提示节点。
+- Loon 的筛选器只支持 `NodeSelect` / `NameKeyword` / `NameRegex`，**不能按订阅名筛选**。
+  因此 `AI节点` 默认等于 `全部节点`；如需只让部分节点进 AI 分组，把 `ALL.loon.conf` 中
+  `AI节点` 的 `FilterKey` 改成匹配这些节点名的正则。
+- 修改本仓库文件后，在 Loon 里下拉刷新配置即可生效。
