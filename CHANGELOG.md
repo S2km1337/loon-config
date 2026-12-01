@@ -1,5 +1,7 @@
 # Changelog
 
 ## 2026-12-02
-- 新增 `ALL.loon.conf`：由 ALL.yaml转换的 Loon 规则配置，提供可订阅的 raw URL。因为需要在 Loon 中通过 URL 直接订阅并更新。
+- 新增 `ALL.loon.conf`：由 ALL.yaml 转换的 Loon 规则配置，提供可订阅的 raw URL。因为需要在 Loon 中通过 URL 直接订阅并更新。
 - 修复 `AI节点` 筛选器的语法错误：Loon 筛选器只支持按节点名/地区，不支持按订阅名，改为 `NameRegex` 并默认等于「全部节点」；同步更新 README 使用说明。
+- 移除 README、配置头和仓库描述中的机场版本字样，避免误解为需要添加指定机场。
+- 隐私检查：配置内无节点、订阅链接、UUID、密码、密钥或私网地址；同时移除示例中的订阅名称。
