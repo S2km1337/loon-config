@@ -1,7 +1,7 @@
 # loon-config
 
-Loon 规则配置，只包含 General / Proxy Group / Rule / Remote Rule，不含节点与订阅链接。
-节点在 Loon App 内自行添加，本配置不绑定任何机场。
+Loon 规则配置，只包含 General / Proxy Group / Rule / Remote Rule。
+
 
 ## 订阅地址
 
