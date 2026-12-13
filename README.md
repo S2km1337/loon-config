@@ -27,4 +27,6 @@ https://testingcf.jsdelivr.net/gh/S2km1337/loon-config@main/ALL.loon.conf
 - Loon 的筛选器只支持 `NodeSelect` / `NameKeyword` / `NameRegex`，**不能按订阅名筛选**。
   因此 `AI节点` 默认等于 `全部节点`；如需只让部分节点进 AI 分组，把 `ALL.loon.conf` 中
   `AI节点` 的 `FilterKey` 改成匹配这些节点名的正则。
+- 分组：OpenAI / Gemini / Muse 都走 `AI服务`；Telegram / TikTok / Emby / Spotify 都走 `社交媒体`。
+- `Bybit` 分组用 `Bybit节点` 筛选器，排除美国节点（Bybit 对美国、中国大陆 IP 直接返回 403），不提供 DIRECT。
 - 修改本仓库文件后，在 Loon 里下拉刷新配置即可生效。
