@@ -15,6 +15,8 @@ https://raw.githubusercontent.com/S2km1337/loon-config/main/ALL.loon.conf
 https://testingcf.jsdelivr.net/gh/S2km1337/loon-config@main/ALL.loon.conf
 ```
 
+注意：这个镜像前面还有一层 Cloudflare 缓存，仓库更新后最多要约 12 小时才会变成新版，jsDelivr 的清缓存也清不掉。刚更新完想马上用，请用上面的 raw 地址，或 `https://cdn.jsdelivr.net/gh/S2km1337/loon-config@main/ALL.loon.conf`。
+
 ## 使用
 
 1. Loon → 配置 → 添加配置 → 填入上面的 URL。
