@@ -32,5 +32,6 @@ https://testingcf.jsdelivr.net/gh/S2km1337/loon-config@main/ALL.loon.conf
 - 分组：OpenAI / Gemini / Muse 都走 `AI服务`；Telegram / TikTok / Emby / Spotify 都走 `社交媒体`。
 - `Bybit` 分组用 `Bybit节点` 筛选器，排除美国节点（Bybit 对美国、中国大陆 IP 直接返回 403），不提供 DIRECT。
 - `Binance` 分组用 `Binance节点` 筛选器，排除美国、加拿大、荷兰节点（币安禁止国家清单，受限地区 API 返回 451），第一个选项是 DIRECT。
+- `Amazon` 分组：第一个选项是 DIRECT（默认直连），后面是全部节点；规则覆盖各国购物站、Prime Video、Alexa / Kindle，不含 AWS 和 amazon.cn。
 - 两个交易所筛选器也会排除 `US-Balancer-01` 这类只用前缀标地区的节点名。
 - 修改本仓库文件后，在 Loon 里下拉刷新配置即可生效。
