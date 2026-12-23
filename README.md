@@ -71,7 +71,7 @@ python3 -I loon_gen.py --cached-services --check  # 离线比对服务组，不�
 - Loon 的筛选器只支持 `NodeSelect` / `NameKeyword` / `NameRegex`，**不能按订阅名筛选**。
   因此 `AI节点` 默认等于 `全部节点`；如需只让部分节点进 AI 分组，把 `ALL.loon.conf` 中
   `AI节点` 的 `FilterKey` 改成匹配这些节点名的正则。
-- 分组：OpenAI / Gemini / Muse 都走 `AI服务`；Telegram / TikTok / Emby / Spotify 都走 `社交媒体`。
+- 分组：OpenAI / Gemini 都走 `AI服务`；Muse 单独走 `Muse`；Telegram / TikTok / Emby / Spotify 都走 `社交媒体`。
 - `Bybit` 分组用 `Bybit节点` 筛选器，排除美国节点（Bybit 对美国、中国大陆 IP 直接返回 403），不提供 DIRECT。
 - `Binance` 分组用 `Binance节点` 筛选器，排除美国、加拿大、荷兰节点（币安禁止国家清单，受限地区 API 返回 451），第一个选项是 DIRECT。
 - `Amazon` 分组：第一个选项是 DIRECT（默认直连），后面是全部节点；规则覆盖各国购物站、Prime Video、Alexa / Kindle，不含 AWS 和 amazon.cn。
